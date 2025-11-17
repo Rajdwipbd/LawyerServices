@@ -1,0 +1,202 @@
+[
+    {
+        "id": 1,
+        "name": "Adv. Rahim Uddin",
+        "license_no": "BD-LAW-2021-105",
+        "expert_on": "Criminal Law",
+        "availability": "Monday - Friday, 10 AM - 6 PM",
+        "consultation_fee": 1500,
+        "experience": "4 years",
+        "img": "https://i.ibb.co.com/rfy8TQnG/lawyer.png"
+    },
+    {
+        "id": 2,
+        "name": "Adv. Nasrin Akter",
+        "license_no": "BD-LAW-2019-233",
+        "expert_on": "Family & Divorce Law",
+        "availability": "Sunday - Thursday, 9 AM - 5 PM",
+        "consultation_fee": 1200,
+        "experience": "6 years",
+        "img": "https://i.ibb.co.com/TDYPNF4Q/doctor-sample.png"
+    },
+    {
+        "id": 3,
+        "name": "Adv. Farhan Chowdhury",
+        "license_no": "BD-LAW-2018-312",
+        "expert_on": "Corporate Law",
+        "availability": "Monday - Saturday, 11 AM - 7 PM",
+        "consultation_fee": 2000,
+        "experience": "7 years",
+        "img": "https://i.ibb.co.com/rfy8TQnG/lawyer.png"
+    },
+    {
+        "id": 4,
+        "name": "Adv. Rafiq Hasan",
+        "license_no": "BD-LAW-2020-189",
+        "expert_on": "Property & Land Law",
+        "availability": "Tuesday - Sunday, 10 AM - 4 PM",
+        "consultation_fee": 1000,
+        "experience": "5 years",
+        "img": "https://i.ibb.co.com/rfy8TQnG/lawyer.png"
+    },
+    {
+        "id": 5,
+        "name": "Adv. Tamanna Sultana",
+        "license_no": "BD-LAW-2022-451",
+        "expert_on": "Cyber Crime & IT Law",
+        "availability": "Monday - Friday, 12 PM - 8 PM",
+        "consultation_fee": 1800,
+        "experience": "3 years",
+        "img": "https://i.ibb.co.com/rfy8TQnG/lawyer.png"
+    },
+    {
+        "id": 6,
+        "name": "Adv. Mahfuz Rahman",
+        "license_no": "BD-LAW-2017-097",
+        "expert_on": "Tax & Finance Law",
+        "availability": "Sunday - Thursday, 9 AM - 3 PM",
+        "consultation_fee": 2500,
+        "experience": "8 years",
+        "img": "https://i.ibb.co.com/rfy8TQnG/lawyer.png"
+    },
+    {
+        "id": 7,
+        "name": "Adv. Arifa Islam",
+        "license_no": "BD-LAW-2020-276",
+        "expert_on": "Employment & Labor Law",
+        "availability": "Monday - Thursday, 10 AM - 6 PM",
+        "consultation_fee": 1400,
+        "experience": "5 years",
+        "img": "https://i.ibb.co.com/rfy8TQnG/lawyer.png"
+    },
+    {
+        "id": 8,
+        "name": "Adv. Kamrul Alam",
+        "license_no": "BD-LAW-2016-155",
+        "expert_on": "Constitutional Law",
+        "availability": "Sunday - Friday, 9 AM - 4 PM",
+        "consultation_fee": 2200,
+        "experience": "9 years",
+        "img": "https://i.ibb.co.com/rfy8TQnG/lawyer.png"
+    },
+    {
+        "id": 9,
+        "name": "Adv. Rehana Chowdhury",
+        "license_no": "BD-LAW-2019-341",
+        "expert_on": "Civil Litigation",
+        "availability": "Monday - Friday, 10 AM - 5 PM",
+        "consultation_fee": 1300,
+        "experience": "6 years",
+        "img": "https://i.ibb.co.com/rfy8TQnG/lawyer.png"
+    },
+    {
+        "id": 10,
+        "name": "Adv. Saimon Hossain",
+        "license_no": "BD-LAW-2021-458",
+        "expert_on": "Immigration Law",
+        "availability": "Sunday - Thursday, 1 PM - 8 PM",
+        "consultation_fee": 1600,
+        "experience": "4 years",
+        "img": "https://i.ibb.co.com/rfy8TQnG/lawyer.png"
+    },
+    {
+        "id": 11,
+        "name": "Adv. Laila Khatun",
+        "license_no": "BD-LAW-2018-221",
+        "expert_on": "Human Rights Law",
+        "availability": "Monday - Friday, 9 AM - 6 PM",
+        "consultation_fee": 1500,
+        "experience": "7 years",
+        "img": "https://i.ibb.co.com/rfy8TQnG/lawyer.png"
+    },
+    {
+        "id": 12,
+        "name": "Adv. Noman Siddique",
+        "license_no": "BD-LAW-2017-392",
+        "expert_on": "Banking & Financial Law",
+        "availability": "Sunday - Thursday, 10 AM - 4 PM",
+        "consultation_fee": 2300,
+        "experience": "8 years",
+        "img": "https://i.ibb.co.com/rfy8TQnG/lawyer.png"
+    },
+    {
+        "id": 13,
+        "name": "Adv. Mehnaz Rahman",
+        "license_no": "BD-LAW-2020-503",
+        "expert_on": "Environmental Law",
+        "availability": "Monday - Friday, 9 AM - 5 PM",
+        "consultation_fee": 1400,
+        "experience": "5 years",
+        "img": "https://i.ibb.co.com/rfy8TQnG/lawyer.png"
+    },
+    {
+        "id": 14,
+        "name": "Adv. Rashed Karim",
+        "license_no": "BD-LAW-2015-088",
+        "expert_on": "International Trade Law",
+        "availability": "Monday - Saturday, 10 AM - 7 PM",
+        "consultation_fee": 2600,
+        "experience": "10 years",
+        "img": "https://i.ibb.co.com/rfy8TQnG/lawyer.png"
+    },
+    {
+        "id": 15,
+        "name": "Adv. Sumaiya Haque",
+        "license_no": "BD-LAW-2019-178",
+        "expert_on": "Consumer Protection Law",
+        "availability": "Sunday - Thursday, 10 AM - 5 PM",
+        "consultation_fee": 1300,
+        "experience": "6 years",
+        "img": "https://i.ibb.co.com/rfy8TQnG/lawyer.png"
+    },
+    {
+        "id": 16,
+        "name": "Adv. Khalid Bin Hasan",
+        "license_no": "BD-LAW-2016-244",
+        "expert_on": "Tax & Customs Law",
+        "availability": "Monday - Friday, 9 AM - 3 PM",
+        "consultation_fee": 2400,
+        "experience": "9 years",
+        "img": "https://i.ibb.co.com/rfy8TQnG/lawyer.png"
+    },
+    {
+        "id": 17,
+        "name": "Adv. Farida Yasmin",
+        "license_no": "BD-LAW-2018-376",
+        "expert_on": "Women & Child Rights",
+        "availability": "Sunday - Thursday, 9 AM - 5 PM",
+        "consultation_fee": 1100,
+        "experience": "7 years",
+        "img": "https://i.ibb.co.com/rfy8TQnG/lawyer.png"
+    },
+    {
+        "id": 18,
+        "name": "Adv. Tanvir Ahsan",
+        "license_no": "BD-LAW-2021-509",
+        "expert_on": "Criminal Appeals",
+        "availability": "Monday - Friday, 11 AM - 7 PM",
+        "consultation_fee": 1700,
+        "experience": "4 years",
+        "img": "https://i.ibb.co.com/rfy8TQnG/lawyer.png"
+    },
+    {
+        "id": 19,
+        "name": "Adv. Rubina Rahim",
+        "license_no": "BD-LAW-2020-271",
+        "expert_on": "Corporate & Contract Law",
+        "availability": "Sunday - Friday, 9 AM - 4 PM",
+        "consultation_fee": 1900,
+        "experience": "5 years",
+        "img": "https://i.ibb.co.com/rfy8TQnG/lawyer.png"
+    },
+    {
+        "id": 20,
+        "name": "Adv. Shafiqur Rahman",
+        "license_no": "BD-LAW-2014-065",
+        "expert_on": "Supreme Court & Constitutional Law",
+        "availability": "Monday - Saturday, 10 AM - 6 PM",
+        "consultation_fee": 3000,
+        "experience": "11 years",
+        "img": "https://i.ibb.co.com/rfy8TQnG/lawyer.png"
+    }
+]
